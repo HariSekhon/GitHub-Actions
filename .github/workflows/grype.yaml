@@ -116,7 +116,9 @@ jobs:
       - name: Grype Filsystem Scan
         if: ${{ inputs.severity || github.event.inputs.severity }}
         # https://github.com/anchore/scan-action
-        uses: anchore/scan-action@v7
+        # no point pinning this to v7 because when that becomes outdated
+        # the age of the vulnerability DB will break all workflows like it did in v3
+        uses: anchore/scan-action@latest
         with:
           path: ${{ env.SCAN_PATH }}
           fail-build: true
@@ -159,7 +161,9 @@ jobs:
         #if: ${{ inputs.severity || github.event.inputs.severity }}
         id: scan
         # https://github.com/anchore/scan-action
-        uses: anchore/scan-action@v7
+        # no point pinning this to v7 because when that becomes outdated
+        # the age of the vulnerability DB will break all workflows like it did in v3
+        uses: anchore/scan-action@latest
         with:
           path: ${{ env.SCAN_PATH }}
           fail-build: false
