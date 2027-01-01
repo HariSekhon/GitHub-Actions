@@ -161,9 +161,8 @@ jobs:
         #if: ${{ inputs.severity || github.event.inputs.severity }}
         id: scan
         # https://github.com/anchore/scan-action
-        # no point pinning this to v7 because when that becomes outdated
-        # the age of the vulnerability DB will break all workflows like it did in v3
-        uses: anchore/scan-action@latest
+        # latest broke so use stable tag
+        uses: anchore/scan-action@v7.4.3
         with:
           path: ${{ env.SCAN_PATH }}
           fail-build: false
