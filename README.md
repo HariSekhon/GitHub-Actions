@@ -26,6 +26,8 @@
 [![Repo on Azure DevOps](https://img.shields.io/badge/repo-Azure%20DevOps-0078D7?logo=azure%20devops)](https://dev.azure.com/harisekhon/GitHub/_git/GitHub-Actions)
 [![Repo on BitBucket](https://img.shields.io/badge/repo-BitBucket-0052CC?logo=bitbucket)](https://bitbucket.org/HariSekhon/GitHub-Actions)
 
+[![DeepWiki](https://img.shields.io/badge/DeepWiki-Documentation-0052CC?logo=googledocs&logoColor=white)](https://deepwiki.com/HariSekhon/GitHub-Actions)
+
 GitHub Actions master template & GitHub Actions Reusable Workflows library.
 
 - [main.yaml](https://github.com/HariSekhon/GitHub-Actions/blob/master/main.yaml) - GitHub Actions master workflow template
